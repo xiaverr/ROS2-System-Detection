@@ -1,0 +1,8 @@
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K In constructor ‘[01m[KSystemStatusSubscriber::[01;32m[KSystemStatusSubscriber[m[K(std::string)[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:19:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SystemStatusSubscriber[m[K’ has no member named ‘[01m[Kstatus_subscrube_[m[K’; did you mean ‘[01m[Kstatus_subscribe_[m[K’?
+   19 |         this->[01;31m[Kstatus_subscrube_[m[K = this->create_subscription<system_status_interfaces::msg::SystemStatus>("system_status",10,std::bind(&SystemStatusSubscriber::subscriber_callback,this, std::placeholders::_1));
+      |               [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |               [32m[Kstatus_subscribe_[m[K
+gmake[2]: *** [CMakeFiles/SystemStatusSubscriber.dir/build.make:76：CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusSubscriber.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

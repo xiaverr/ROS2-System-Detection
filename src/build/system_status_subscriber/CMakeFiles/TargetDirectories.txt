@@ -1,0 +1,10 @@
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/uninstall.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/system_status_subscriber_uninstall.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/SystemStatusSubscriber.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/test.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/edit_cache.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/rebuild_cache.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/list_install_components.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/install.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/install/local.dir
+/home/xiaver/System-Detection/src/build/system_status_subscriber/CMakeFiles/install/strip.dir

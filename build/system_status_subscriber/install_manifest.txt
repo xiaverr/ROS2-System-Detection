@@ -1,0 +1,16 @@
+/home/xiaver/System-Detection/install/system_status_subscriber/lib/system_status_subscriber/SystemStatusSubscriber
+/home/xiaver/System-Detection/install/system_status_subscriber/share/ament_index/resource_index/package_run_dependencies/system_status_subscriber
+/home/xiaver/System-Detection/install/system_status_subscriber/share/ament_index/resource_index/parent_prefix_path/system_status_subscriber
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/environment/ament_prefix_path.sh
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/environment/ament_prefix_path.dsv
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/environment/path.sh
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/environment/path.dsv
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/local_setup.bash
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/local_setup.sh
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/local_setup.zsh
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/local_setup.dsv
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/package.dsv
+/home/xiaver/System-Detection/install/system_status_subscriber/share/ament_index/resource_index/packages/system_status_subscriber
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/cmake/system_status_subscriberConfig.cmake
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/cmake/system_status_subscriberConfig-version.cmake
+/home/xiaver/System-Detection/install/system_status_subscriber/share/system_status_subscriber/package.xml

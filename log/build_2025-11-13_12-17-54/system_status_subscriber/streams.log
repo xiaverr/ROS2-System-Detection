@@ -1,0 +1,31 @@
+[0.009s] Invoking command in '/home/xiaver/System-Detection/build/system_status_subscriber': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_subscriber -- -j8 -l8
+[0.030s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.202s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.225s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.231s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.240s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.250s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.294s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.295s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.347s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.396s] -- Found system_status_interfaces: 0.0.0 (/home/xiaver/System-Detection/install/system_status_interfaces/share/system_status_interfaces/cmake)
+[0.413s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.487s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.487s] -- Configured cppcheck include dirs: 
+[0.487s] -- Configured cppcheck exclude dirs and/or files: 
+[0.488s] -- Added test 'lint_cmake' to check CMake code style
+[0.488s] -- Added test 'uncrustify' to check C / C++ code style
+[0.488s] -- Configured uncrustify additional arguments: 
+[0.488s] -- Added test 'xmllint' to check XML markup files
+[0.489s] -- Configuring done (0.5s)
+[0.498s] -- Generating done (0.0s)
+[0.501s] -- Build files have been written to: /home/xiaver/System-Detection/build/system_status_subscriber
+[0.547s] [ 50%] [32mBuilding CXX object CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o[0m
+[0.712s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:3:10:[m[K [01;31m[Kfatal error: [m[KQApplication: 没有那个文件或目录
+[0.712s]     3 | #include [01;31m[K<QApplication>[m[K
+[0.712s]       |          [01;31m[K^~~~~~~~~~~~~~[m[K
+[0.712s] compilation terminated.
+[0.714s] gmake[2]: *** [CMakeFiles/SystemStatusSubscriber.dir/build.make:76：CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o] 错误 1
+[0.714s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusSubscriber.dir/all] 错误 2
+[0.714s] gmake: *** [Makefile:146：all] 错误 2
+[0.719s] Invoked command in '/home/xiaver/System-Detection/build/system_status_subscriber' returned '2': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_subscriber -- -j8 -l8

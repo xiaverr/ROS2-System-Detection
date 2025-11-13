@@ -1,0 +1,47 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o[0m
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:1[m[K:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K In member function ‘[01m[Kvoid SystemStatusSubscriber::[01;32m[Ksubscriber_callback[m[K(system_status_interfaces::msg::SystemStatus)[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:13:21:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 6 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   13 |                     [01;35m[K"收到[%s]指令\n host_name: %s\n memory_total: %f\n memory_available: %f\n memory_percent: %f\n cpu_percent: %f\n net_recv: %f\n net_send: %f\n"[m[K,
+      |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   14 |                     msg.host_name.c_str(), [32m[Kmsg.memory_total[m[K, msg.memory_available, msg.memory_percent, msg.cpu_percent, msg.net_recv, msg.net_send);
+      |                                            [32m[K~~~~~~~~~~~~~~~~[m[K
+      |                                                [32m[K|[m[K
+      |                                                [32m[Kdouble[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:13:29:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   13 |                     "收到[%[01;36m[Ks][m[K指令\n host_name: %s\n memory_total: %f\n memory_available: %f\n memory_percent: %f\n cpu_percent: %f\n net_recv: %f\n net_send: %f\n",
+      |                            [01;36m[K~^[m[K
+      |                             [01;36m[K|[m[K
+      |                             [01;36m[Kchar*[m[K
+      |                            [32m[Ksf[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:13:21:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%f[m[K’ expects a matching ‘[01m[Kdouble[m[K’ argument [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   13 |                     [01;35m[K"收到[%s]指令\n host_name: %s\n memory_total: %f\n memory_available: %f\n memory_percent: %f\n cpu_percent: %f\n net_recv: %f\n net_send: %f\n"[m[K,
+      |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:13:138:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   13 |                     "收到[%s]指令\n host_name: %s\n memory_total: %f\n memory_available: %f\n memory_percent: %f\n cpu_percent: %f\n net[01;36m[K_r[m[Kecv: %f\n net_send: %f\n",
+      |                                                                                                                                         [01;36m[K~^[m[K
+      |                                                                                                                                          [01;36m[K|[m[K
+      |                                                                                                                                          [01;36m[Kdouble[m[K
+[100%] [32m[1mLinking CXX executable SystemStatusSubscriber[0m
+[100%] Built target SystemStatusSubscriber
+-- Install configuration: ""
+-- Installing: /home/xiaver/System-Detection/src/install/system_status_subscriber/lib/system_status_subscriber/SystemStatusSubscriber
+-- Set non-toolchain portion of runtime path of "/home/xiaver/System-Detection/src/install/system_status_subscriber/lib/system_status_subscriber/SystemStatusSubscriber" to ""
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/ament_index/resource_index/package_run_dependencies/system_status_subscriber
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/ament_index/resource_index/parent_prefix_path/system_status_subscriber
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/environment/ament_prefix_path.sh
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/environment/path.sh
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/environment/path.dsv
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/local_setup.bash
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/local_setup.sh
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/local_setup.zsh
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/local_setup.dsv
+-- Installing: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/package.dsv
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/ament_index/resource_index/packages/system_status_subscriber
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/cmake/system_status_subscriberConfig.cmake
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/cmake/system_status_subscriberConfig-version.cmake
+-- Up-to-date: /home/xiaver/System-Detection/src/install/system_status_subscriber/share/system_status_subscriber/package.xml

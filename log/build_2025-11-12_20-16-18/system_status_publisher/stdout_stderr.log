@@ -1,0 +1,72 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/SystemStatusPublisher.dir/src/system_info.cpp.o[0m
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In member function ‘[01m[Kfloat SystemInfo::[01;32m[Kget_memory_info[m[K(const std::string&)[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:60:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kstringstream[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::stringstream[m[K’?
+   60 |             [01;31m[Kstringstream[m[K ss(line)
+      |             [01;31m[K^~~~~~~~~~~~[m[K
+      |             [32m[Kstd::stringstream[m[K
+In file included from [01m[K/usr/include/c++/13/ios:40[m[K,
+                 from [01m[K/usr/include/c++/13/istream:40[m[K,
+                 from [01m[K/usr/include/c++/13/fstream:40[m[K,
+                 from [01m[K/home/xiaver/System-Detection/src/system_status_publisher/include/system_status_publisher/system_info.hpp:6[m[K,
+                 from [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:1[m[K:
+[01m[K/usr/include/c++/13/iosfwd:158:41:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stringstream[m[K’ declared here
+  158 |   typedef basic_stringstream<char>      [01;36m[Kstringstream[m[K;
+      |                                         [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:63:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ was not declared in this scope
+   63 |             [01;31m[Kstring[m[K unit;
+      |             [01;31m[K^~~~~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:63:13:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/usr/include/c++/13/iosfwd:41[m[K:
+[01m[K/usr/include/c++/13/bits/stringfwd.h:77:33:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::string[m[K’
+   77 |   typedef basic_string<char>    [01;36m[Kstring[m[K;
+      |                                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/bits/locale_classes.h:40[m[K,
+                 from [01m[K/usr/include/c++/13/bits/ios_base.h:41[m[K,
+                 from [01m[K/usr/include/c++/13/ios:44[m[K:
+[01m[K/usr/include/c++/13/string:66:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::string[m[K’
+   66 |     using [01;36m[Kstring[m[K    = basic_string<char>;
+      |           [01;36m[K^~~~~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:64:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kss[m[K’ was not declared in this scope
+   64 |             [01;31m[Kss[m[K >> key >> value >> unit;
+      |             [01;31m[K^~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:64:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kkey[m[K’ was not declared in this scope; did you mean ‘[01m[Kkey_t[m[K’?
+   64 |             ss >> [01;31m[Kkey[m[K >> value >> unit;
+      |                   [01;31m[K^~~[m[K
+      |                   [32m[Kkey_t[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:64:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kunit[m[K’ was not declared in this scope; did you mean ‘[01m[Kuint[m[K’?
+   64 |             ss >> key >> value >> [01;31m[Kunit[m[K;
+      |                                   [01;31m[K^~~~[m[K
+      |                                   [32m[Kuint[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In function ‘[01m[Kfloat[01;32m[K get_net_send[m[K()[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:93:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+   93 |     [01;31m[Kstd[m[K::string line;
+      |     [01;31m[K^~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:94:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope; did you mean ‘[01m[Klink[m[K’?
+   94 |     getline(proc_stat, [01;31m[Kline[m[K);
+      |                        [01;31m[K^~~~[m[K
+      |                        [32m[Klink[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:99:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+   99 |     [01;31m[Kstd[m[K::string key;
+      |     [01;31m[K^~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:100:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kkey[m[K’ was not declared in this scope; did you mean ‘[01m[Kkey_t[m[K’?
+  100 |     ss >> [01;31m[Kkey[m[K;
+      |           [01;31m[K^~~[m[K
+      |           [32m[Kkey_t[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In function ‘[01m[Kfloat[01;32m[K get_net_recv[m[K()[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:112:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+  112 |     [01;31m[Kstd[m[K::string line;
+      |     [01;31m[K^~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:113:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope; did you mean ‘[01m[Klink[m[K’?
+  113 |     getline(proc_stat, [01;31m[Kline[m[K);
+      |                        [01;31m[K^~~~[m[K
+      |                        [32m[Klink[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:118:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+  118 |     [01;31m[Kstd[m[K::string key;
+      |     [01;31m[K^~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:120:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kkey[m[K’ was not declared in this scope; did you mean ‘[01m[Kkey_t[m[K’?
+  120 |     ss >> [01;31m[Kkey[m[K >> value;
+      |           [01;31m[K^~~[m[K
+      |           [32m[Kkey_t[m[K
+gmake[2]: *** [CMakeFiles/SystemStatusPublisher.dir/build.make:76：CMakeFiles/SystemStatusPublisher.dir/src/system_info.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusPublisher.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

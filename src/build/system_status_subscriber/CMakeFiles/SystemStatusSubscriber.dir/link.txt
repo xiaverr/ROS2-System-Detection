@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o -o SystemStatusSubscriber  -lrclcpp -lsystem_status_interfaces 

@@ -1,0 +1,46 @@
+[0.008s] Invoking command in '/home/xiaver/System-Detection/build/system_status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/xiaver/System-Detection/src/system_status_interfaces -DCMAKE_INSTALL_PREFIX=/home/xiaver/System-Detection/install/system_status_interfaces
+[0.019s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.162s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[0.163s]   find_package called with invalid argument "erfaces"
+[0.163s] 
+[0.163s] [0m
+[0.163s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.164s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.190s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.210s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.337s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:57 (message):
+[0.337s]   execute_process(/home/xiaver/miniconda3/bin/python3 -m rosidl_adapter
+[0.337s]   --package-name system_status_interfaces --arguments-file
+[0.337s]   /home/xiaver/System-Detection/build/system_status_interfaces/rosidl_adapter__arguments__system_status_interfaces.json
+[0.337s]   --output-dir
+[0.337s]   /home/xiaver/System-Detection/build/system_status_interfaces/rosidl_adapter/system_status_interfaces
+[0.337s]   --output-file
+[0.337s]   /home/xiaver/System-Detection/build/system_status_interfaces/rosidl_adapter/system_status_interfaces.idls)
+[0.337s]   returned error code 1:
+[0.337s] 
+[0.337s]   Traceback (most recent call last):
+[0.337s] 
+[0.337s]     File "/home/xiaver/miniconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[0.337s]       return _run_code(code, main_globals, None,
+[0.338s]     File "/home/xiaver/miniconda3/lib/python3.10/runpy.py", line 86, in _run_code
+[0.338s]       exec(code, run_globals)
+[0.338s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.338s]       sys.exit(main())
+[0.338s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/main.py", line 53, in main
+[0.338s]       abs_idl_file = convert_to_idl(
+[0.338s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl
+[0.338s]       from rosidl_adapter.msg import convert_msg_to_idl
+[0.338s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>
+[0.338s]       from rosidl_adapter.resource import expand_template
+[0.338s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>
+[0.338s]       import em
+[0.338s] 
+[0.338s]   ModuleNotFoundError: No module named 'em'
+[0.338s] 
+[0.338s] Call Stack (most recent call first):
+[0.338s]   /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:132 (rosidl_adapt_interfaces)
+[0.338s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.338s] 
+[0.338s] [0m
+[0.338s] -- Configuring incomplete, errors occurred!
+[0.343s] Invoked command in '/home/xiaver/System-Detection/build/system_status_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/xiaver/System-Detection/src/system_status_interfaces -DCMAKE_INSTALL_PREFIX=/home/xiaver/System-Detection/install/system_status_interfaces

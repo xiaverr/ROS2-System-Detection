@@ -1,0 +1,127 @@
+[0.009s] Invoking command in '/home/xiaver/System-Detection/build/system_status_publisher': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_publisher -- -j8 -l8
+[0.064s] [ 33%] [32mBuilding CXX object CMakeFiles/SystemStatusPublisher.dir/src/system_info.cpp.o[0m
+[0.065s] [ 66%] [32mBuilding CXX object CMakeFiles/SystemStatusPublisher.dir/src/SystemStatusPublisher.cpp.o[0m
+[0.322s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In member function ‘[01m[Kfloat SystemInfo::[01;32m[Kget_memory_info[m[K(const std::string&)[m[K’:
+[0.322s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:57:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ was not declared in this scope
+[0.322s]    57 |     [01;31m[Kstring[m[K line;
+[0.322s]       |     [01;31m[K^~~~~~[m[K
+[0.322s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:57:5:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[0.322s] In file included from [01m[K/usr/include/c++/13/iosfwd:41[m[K,
+[0.322s]                  from [01m[K/usr/include/c++/13/ios:40[m[K,
+[0.322s]                  from [01m[K/usr/include/c++/13/istream:40[m[K,
+[0.322s]                  from [01m[K/usr/include/c++/13/fstream:40[m[K,
+[0.322s]                  from [01m[K/home/xiaver/System-Detection/src/system_status_publisher/include/system_status_publisher/system_info.hpp:6[m[K,
+[0.322s]                  from [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:1[m[K:
+[0.322s] [01m[K/usr/include/c++/13/bits/stringfwd.h:77:33:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::string[m[K’
+[0.323s]    77 |   typedef basic_string<char>    [01;36m[Kstring[m[K;
+[0.323s]       |                                 [01;36m[K^~~~~~[m[K
+[0.323s] In file included from [01m[K/usr/include/c++/13/bits/locale_classes.h:40[m[K,
+[0.323s]                  from [01m[K/usr/include/c++/13/bits/ios_base.h:41[m[K,
+[0.323s]                  from [01m[K/usr/include/c++/13/ios:44[m[K:
+[0.323s] [01m[K/usr/include/c++/13/string:66:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::string[m[K’
+[0.323s]    66 |     using [01;36m[Kstring[m[K    = basic_string<char>;
+[0.323s]       |           [01;36m[K^~~~~~[m[K
+[0.323s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:58:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope; did you mean ‘[01m[Klink[m[K’?
+[0.323s]    58 |     while (getline(proc_stat, [01;31m[Kline[m[K)) {
+[0.323s]       |                               [01;31m[K^~~~[m[K
+[0.323s]       |                               [32m[Klink[m[K
+[0.323s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:60:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kstringstream[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::stringstream[m[K’?
+[0.323s]    60 |             [01;31m[Kstringstream[m[K ss(line)
+[0.323s]       |             [01;31m[K^~~~~~~~~~~~[m[K
+[0.324s]       |             [32m[Kstd::stringstream[m[K
+[0.324s] [01m[K/usr/include/c++/13/iosfwd:158:41:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stringstream[m[K’ declared here
+[0.324s]   158 |   typedef basic_stringstream<char>      [01;36m[Kstringstream[m[K;
+[0.324s]       |                                         [01;36m[K^~~~~~~~~~~~[m[K
+[0.324s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:63:19:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kunit[m[K’
+[0.324s]    63 |             string[01;31m[K [m[K[32m[Kunit[m[K;
+[0.324s]       |                   [01;31m[K^[m[K[32m[K~~~~[m[K
+[0.324s]       |                   [32m[K;[m[K
+[0.325s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:64:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kss[m[K’ was not declared in this scope
+[0.325s]    64 |             [01;31m[Kss[m[K >> key >> value >> unit;
+[0.325s]       |             [01;31m[K^~[m[K
+[0.326s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:64:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kkey[m[K’ was not declared in this scope; did you mean ‘[01m[Kkey_t[m[K’?
+[0.326s]    64 |             ss >> [01;31m[Kkey[m[K >> value >> unit;
+[0.326s]       |                   [01;31m[K^~~[m[K
+[0.326s]       |                   [32m[Kkey_t[m[K
+[0.328s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:64:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kunit[m[K’ was not declared in this scope; did you mean ‘[01m[Kuint[m[K’?
+[0.328s]    64 |             ss >> key >> value >> [01;31m[Kunit[m[K;
+[0.328s]       |                                   [01;31m[K^~~~[m[K
+[0.328s]       |                                   [32m[Kuint[m[K
+[0.331s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In member function ‘[01m[Kfloat SystemInfo::[01;32m[Kget_memory_percent[m[K()[m[K’:
+[0.331s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:83:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat32[m[K’ was not declared in this scope; did you mean ‘[01m[K_Float32[m[K’?
+[0.331s]    83 |     [01;31m[Kfloat32[m[K mem_total = get_memory_info("MemTotal");
+[0.331s]       |     [01;31m[K^~~~~~~[m[K
+[0.331s]       |     [32m[K_Float32[m[K
+[0.331s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:84:12:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kmem_free[m[K’
+[0.331s]    84 |     float32[01;31m[K [m[K[32m[Kmem_free[m[K = get_memory_info("MemFree");
+[0.332s]       |            [01;31m[K^[m[K[32m[K~~~~~~~~[m[K
+[0.332s]       |            [32m[K;[m[K
+[0.333s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:86:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kmem_free[m[K’ was not declared in this scope
+[0.333s]    86 |     return [01;31m[Kmem_free[m[K / mem_total * 100;
+[0.333s]       |            [01;31m[K^~~~~~~~[m[K
+[0.335s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:86:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kmem_total[m[K’ was not declared in this scope
+[0.335s]    86 |     return mem_free / [01;31m[Kmem_total[m[K * 100;
+[0.335s]       |                       [01;31m[K^~~~~~~~~[m[K
+[0.336s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In function ‘[01m[Kfloat[01;32m[K get_net_send[m[K()[m[K’:
+[0.336s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:92:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kifstream[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::ifstream[m[K’?
+[0.336s]    92 |     [01;31m[Kifstream[m[K proc_stat("/proc/net/dev")
+[0.337s]       |     [01;31m[K^~~~~~~~[m[K
+[0.337s]       |     [32m[Kstd::ifstream[m[K
+[0.337s] [01m[K/usr/include/c++/13/iosfwd:164:41:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::ifstream[m[K’ declared here
+[0.337s]   164 |   typedef basic_ifstream<char>          [01;36m[Kifstream[m[K;
+[0.337s]       |                                         [01;36m[K^~~~~~~~[m[K
+[0.337s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:94:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kproc_stat[m[K’ was not declared in this scope
+[0.337s]    94 |     getline([01;31m[Kproc_stat[m[K, line);
+[0.337s]       |             [01;31m[K^~~~~~~~~[m[K
+[0.339s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:94:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope; did you mean ‘[01m[Klink[m[K’?
+[0.339s]    94 |     getline(proc_stat, [01;31m[Kline[m[K);
+[0.339s]       |                        [01;31m[K^~~~[m[K
+[0.339s]       |                        [32m[Klink[m[K
+[0.339s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:98:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kstringstream[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::stringstream[m[K’?
+[0.340s]    98 |     [01;31m[Kstringstream[m[K ss(line)
+[0.340s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[0.340s]       |     [32m[Kstd::stringstream[m[K
+[0.340s] [01m[K/usr/include/c++/13/iosfwd:158:41:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stringstream[m[K’ declared here
+[0.340s]   158 |   typedef basic_stringstream<char>      [01;36m[Kstringstream[m[K;
+[0.340s]       |                                         [01;36m[K^~~~~~~~~~~~[m[K
+[0.340s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:100:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kss[m[K’ was not declared in this scope
+[0.340s]   100 |     [01;31m[Kss[m[K >> key;
+[0.340s]       |     [01;31m[K^~[m[K
+[0.341s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:100:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kkey[m[K’ was not declared in this scope; did you mean ‘[01m[Kkey_t[m[K’?
+[0.341s]   100 |     ss >> [01;31m[Kkey[m[K;
+[0.341s]       |           [01;31m[K^~~[m[K
+[0.341s]       |           [32m[Kkey_t[m[K
+[0.342s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In function ‘[01m[Kfloat[01;32m[K get_net_recv[m[K()[m[K’:
+[0.342s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:111:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kifstream[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::ifstream[m[K’?
+[0.342s]   111 |     [01;31m[Kifstream[m[K proc_stat("/proc/net/dev")
+[0.342s]       |     [01;31m[K^~~~~~~~[m[K
+[0.342s]       |     [32m[Kstd::ifstream[m[K
+[0.342s] [01m[K/usr/include/c++/13/iosfwd:164:41:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::ifstream[m[K’ declared here
+[0.342s]   164 |   typedef basic_ifstream<char>          [01;36m[Kifstream[m[K;
+[0.342s]       |                                         [01;36m[K^~~~~~~~[m[K
+[0.342s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:113:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kproc_stat[m[K’ was not declared in this scope
+[0.342s]   113 |     getline([01;31m[Kproc_stat[m[K, line);
+[0.343s]       |             [01;31m[K^~~~~~~~~[m[K
+[0.343s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:113:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope; did you mean ‘[01m[Klink[m[K’?
+[0.343s]   113 |     getline(proc_stat, [01;31m[Kline[m[K);
+[0.343s]       |                        [01;31m[K^~~~[m[K
+[0.344s]       |                        [32m[Klink[m[K
+[0.344s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:117:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kstringstream[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::stringstream[m[K’?
+[0.344s]   117 |     [01;31m[Kstringstream[m[K ss(line)
+[0.344s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[0.344s]       |     [32m[Kstd::stringstream[m[K
+[0.344s] [01m[K/usr/include/c++/13/iosfwd:158:41:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stringstream[m[K’ declared here
+[0.344s]   158 |   typedef basic_stringstream<char>      [01;36m[Kstringstream[m[K;
+[0.344s]       |                                         [01;36m[K^~~~~~~~~~~~[m[K
+[0.344s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:120:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kss[m[K’ was not declared in this scope
+[0.344s]   120 |     [01;31m[Kss[m[K >> key >> value;
+[0.344s]       |     [01;31m[K^~[m[K
+[0.345s] [01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:120:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kkey[m[K’ was not declared in this scope; did you mean ‘[01m[Kkey_t[m[K’?
+[0.345s]   120 |     ss >> [01;31m[Kkey[m[K >> value;
+[0.345s]       |           [01;31m[K^~~[m[K
+[0.345s]       |           [32m[Kkey_t[m[K
+[0.379s] gmake[2]: *** [CMakeFiles/SystemStatusPublisher.dir/build.make:76：CMakeFiles/SystemStatusPublisher.dir/src/system_info.cpp.o] 错误 1
+[0.379s] gmake[2]: *** 正在等待未完成的任务....
+[3.308s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusPublisher.dir/all] 错误 2
+[3.309s] gmake: *** [Makefile:146：all] 错误 2
+[3.311s] Invoked command in '/home/xiaver/System-Detection/build/system_status_publisher' returned '2': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_publisher -- -j8 -l8

@@ -1,0 +1,82 @@
+[0.014s] Invoking command in '/home/xiaver/System-Detection/src/build/system_status_subscriber': CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/src/install/system_status_interfaces:/home/xiaver/System-Detection/src/install/system_status_subscriber:/home/xiaver/System-Detection/src/install/system_status_publisher:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/xiaver/System-Detection/src/build/system_status_subscriber -- -j8 -l8
+[0.042s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.258s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.285s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.292s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.302s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.312s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.366s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.366s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.421s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.478s] -- Found system_status_interfaces: 0.0.0 (/home/xiaver/System-Detection/src/install/system_status_interfaces/share/system_status_interfaces/cmake)
+[0.489s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.574s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.574s] -- Configured cppcheck include dirs: 
+[0.575s] -- Configured cppcheck exclude dirs and/or files: 
+[0.575s] -- Added test 'lint_cmake' to check CMake code style
+[0.576s] -- Added test 'uncrustify' to check C / C++ code style
+[0.576s] -- Configured uncrustify additional arguments: 
+[0.576s] -- Added test 'xmllint' to check XML markup files
+[0.576s] -- Configuring done (0.5s)
+[0.586s] -- Generating done (0.0s)
+[0.589s] -- Build files have been written to: /home/xiaver/System-Detection/src/build/system_status_subscriber
+[0.625s] [ 50%] [32mBuilding CXX object CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o[0m
+[2.432s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:4:51:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K([m[K’ token
+[2.432s]     4 | class SystemStatusSubscriber : public rclcpp::Node[01;31m[K([m[K)
+[2.432s]       |                                                   [01;31m[K^[m[K
+[2.432s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:4:52:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+[2.433s]     4 | class SystemStatusSubscriber : public rclcpp::Node([01;31m[K)[m[K
+[2.433s]       |                                                    [01;31m[K^[m[K
+[2.433s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, const char**)[m[K’:
+[2.433s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:28:17:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kvoid rclcpp::[01;32m[Kinit[m[K(int, const char* const*, const InitOptions&, SignalHandlerOptions)[m[K’
+[2.433s]    28 |     [01;31m[Krclcpp::init()[m[K;
+[2.433s]       |     [01;31m[K~~~~~~~~~~~~^~[m[K
+[2.433s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:25[m[K,
+[2.433s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[2.433s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[2.433s]                  from [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:1[m[K:
+[2.433s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/utilities.hpp:75:1:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.433s]    75 | [01;36m[Kinit[m[K(
+[2.433s]       | [01;36m[K^~~~[m[K
+[2.434s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:30:17:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kspin(std::shared_ptr<SystemStatusSubscriber>&)[m[K’
+[2.434s]    30 |     [01;31m[Krclcpp::spin(node)[m[K;
+[2.434s]       |     [01;31m[K~~~~~~~~~~~~^~~~~~[m[K
+[2.434s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K:
+[2.434s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:58:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::[01;32m[Kspin[m[K(node_interfaces::NodeBaseInterface::SharedPtr)[m[K’
+[2.434s]    58 | [01;36m[Kspin[m[K(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr);
+[2.434s]       | [01;36m[K^~~~[m[K
+[2.434s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:58:60:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kshared_ptr<[01;32m[KSystemStatusSubscriber[m[K>[m[K’ to ‘[01m[Kshared_ptr<[01;32m[Krclcpp::node_interfaces::NodeBaseInterface[m[K>[m[K’
+[2.434s]    58 | spin([01;36m[Krclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr[m[K);
+[2.434s]       |      [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[2.434s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:62:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::[01;32m[Kspin[m[K(Node::SharedPtr)[m[K’
+[2.434s]    62 | [01;36m[Kspin[m[K(rclcpp::Node::SharedPtr node_ptr);
+[2.434s]       | [01;36m[K^~~~[m[K
+[2.434s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:62:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kshared_ptr<[01;32m[KSystemStatusSubscriber[m[K>[m[K’ to ‘[01m[Kshared_ptr<[01;32m[Krclcpp::Node[m[K>[m[K’
+[2.435s]    62 | spin([01;36m[Krclcpp::Node::SharedPtr node_ptr[m[K);
+[2.435s]       |      [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[2.435s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:26:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.435s]    26 | int main([01;35m[Kint argc[m[K, char const *argv[])
+[2.435s]       |          [01;35m[K~~~~^~~~[m[K
+[2.435s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:26:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.435s]    26 | int main(int argc, [01;35m[Kchar const *argv[][m[K)
+[2.435s]       |                    [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[2.821s] In file included from [01m[K/usr/include/c++/13/bits/shared_ptr_base.h:60[m[K,
+[2.822s]                  from [01m[K/usr/include/c++/13/bits/shared_ptr.h:53[m[K,
+[2.822s]                  from [01m[K/usr/include/c++/13/memory:80[m[K,
+[2.822s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169[m[K:
+[2.822s] /usr/include/c++/13/ext/aligned_buffer.h: In instantiation of ‘[01m[Kstruct __gnu_cxx::__aligned_buffer<SystemStatusSubscriber>[m[K’:
+[2.822s] [01m[K/usr/include/c++/13/bits/shared_ptr_base.h:591:35:[m[K   required from ‘[01m[Kclass std::_Sp_counted_ptr_inplace<SystemStatusSubscriber, std::allocator<void>, __gnu_cxx::_S_atomic>::_Impl[m[K’
+[2.822s] [01m[K/usr/include/c++/13/bits/shared_ptr_base.h:652:13:[m[K   required from ‘[01m[Kclass std::_Sp_counted_ptr_inplace<SystemStatusSubscriber, std::allocator<void>, __gnu_cxx::_S_atomic>[m[K’
+[2.822s] [01m[K/usr/include/c++/13/bits/shared_ptr_base.h:968:43:[m[K   required from ‘[01m[Kstd::__shared_count<_Lp>::[01;32m[K__shared_count[m[K(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [35m[K[with _Tp = SystemStatusSubscriber; _Alloc = std::allocator<void>; _Args = {const char (&)[23]}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[2.822s] [01m[K/usr/include/c++/13/bits/shared_ptr_base.h:1712:14:[m[K   required from ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::[01;32m[K__shared_ptr[m[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [35m[K[with _Alloc = std::allocator<void>; _Args = {const char (&)[23]}; _Tp = SystemStatusSubscriber; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[2.822s] [01m[K/usr/include/c++/13/bits/shared_ptr.h:464:59:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp>::[01;32m[Kshared_ptr[m[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [35m[K[with _Alloc = std::allocator<void>; _Args = {const char (&)[23]}; _Tp = SystemStatusSubscriber][m[K[m[K’
+[2.822s] [01m[K/usr/include/c++/13/bits/shared_ptr.h:1009:14:[m[K   required from ‘[01m[Kstd::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::[01;32m[Kmake_shared[m[K(_Args&& ...) [35m[K[with _Tp = SystemStatusSubscriber; _Args = {const char (&)[23]}; typename enable_if<(! is_array< <template-parameter-1-1> >::value), _Tp>::type = SystemStatusSubscriber][m[K[m[K’
+[2.822s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:29:57:[m[K   required from here
+[2.822s] [01m[K/usr/include/c++/13/ext/aligned_buffer.h:93:28:[m[K [01;31m[Kerror: [m[Kinvalid application of ‘[01m[Ksizeof[m[K’ to incomplete type ‘[01m[KSystemStatusSubscriber[m[K’
+[2.822s]    93 |     : std::aligned_storage<[01;31m[Ksizeof(_Tp)[m[K, __alignof__(_Tp)>
+[2.822s]       |                            [01;31m[K^~~~~~~~~~~[m[K
+[2.823s] [01m[K/usr/include/c++/13/ext/aligned_buffer.h:93:28:[m[K [01;31m[Kerror: [m[Kinvalid application of ‘[01m[Ksizeof[m[K’ to incomplete type ‘[01m[KSystemStatusSubscriber[m[K’
+[3.009s] gmake[2]: *** [CMakeFiles/SystemStatusSubscriber.dir/build.make:76：CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o] 错误 1
+[3.009s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusSubscriber.dir/all] 错误 2
+[3.010s] gmake: *** [Makefile:146：all] 错误 2
+[3.015s] Invoked command in '/home/xiaver/System-Detection/src/build/system_status_subscriber' returned '2': CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/src/install/system_status_interfaces:/home/xiaver/System-Detection/src/install/system_status_subscriber:/home/xiaver/System-Detection/src/install/system_status_publisher:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/xiaver/System-Detection/src/build/system_status_subscriber -- -j8 -l8

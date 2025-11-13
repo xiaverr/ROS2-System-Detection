@@ -1,0 +1,179 @@
+[0.017s] Invoking command in '/home/xiaver/System-Detection/build/system_status_subscriber': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_subscriber -- -j8 -l8
+[0.116s] [ 50%] [32mBuilding CXX object CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o[0m
+[3.433s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K In member function ‘[01m[Kvoid SystemStatusSubscriber::[01;32m[Ksubscriber_callback[m[K(system_status_interfaces::msg::SystemStatus)[m[K’:
+[3.434s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:31:34:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KQMetaObject::invokeMethod(SystemStatusSubscriber*, const char [9], Qt::ConnectionType, QArgument<QString>, QArgument<double>, QArgument<double>, QArgument<double>, QArgument<double>, QArgument<double>, QArgument<double>)[m[K’
+[3.434s]    31 |         [01;31m[KQMetaObject::invokeMethod(this, "updateUI", Qt::QueuedConnection,[m[K
+[3.434s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.434s]    32 | [01;31m[K                                  Q_ARG(QString, QString::fromStdString(msg.host_name)),[m[K
+[3.434s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.435s]    33 | [01;31m[K                                  Q_ARG(double, msg.memory_total),[m[K
+[3.435s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.435s]    34 | [01;31m[K                                  Q_ARG(double, msg.memory_available),[m[K
+[3.435s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.435s]    35 | [01;31m[K                                  Q_ARG(double, msg.memory_percent),[m[K
+[3.435s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.435s]    36 | [01;31m[K                                  Q_ARG(double, msg.cpu_percent),[m[K
+[3.435s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.435s]    37 | [01;31m[K                                  Q_ARG(double, msg.net_recv),[m[K
+[3.435s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.435s]    38 | [01;31m[K                                  Q_ARG(double, msg.net_send))[m[K;
+[3.436s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.436s] In file included from [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:46[m[K,
+[3.436s]                  from [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreapplication.h:46[m[K,
+[3.436s]                  from [01m[K/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qapplication.h:44[m[K,
+[3.436s]                  from [01m[K/usr/include/x86_64-linux-gnu/qt5/QtWidgets/QApplication:1[m[K,
+[3.436s]                  from [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:3[m[K:
+[3.436s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:476:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Func> static typename std::enable_if<((QtPrivate::FunctionPointer<Func>::IsPointerToMemberFunction && (! std::is_convertible<_U1, const char*>::value)) && (QtPrivate::FunctionPointer<Func>::ArgumentCount == 0)), bool>::type QMetaObject::[01;32m[KinvokeMethod[m[K(typename QtPrivate::FunctionPointer<Func>::Object*, Func, Qt::ConnectionType, typename QtPrivate::FunctionPointer<Func>::ReturnType*)[m[K’
+[3.436s]   476 |     [01;36m[KinvokeMethod[m[K(typename QtPrivate::FunctionPointer<Func>::Object *object,
+[3.436s]       |     [01;36m[K^~~~~~~~~~~~[m[K
+[3.436s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:476:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.436s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:31:34:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 10 provided
+[3.437s]    31 |         [01;36m[KQMetaObject::invokeMethod(this, "updateUI", Qt::QueuedConnection,[m[K
+[3.437s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.437s]    32 | [01;36m[K                                  Q_ARG(QString, QString::fromStdString(msg.host_name)),[m[K
+[3.437s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.437s]    33 | [01;36m[K                                  Q_ARG(double, msg.memory_total),[m[K
+[3.437s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.437s]    34 | [01;36m[K                                  Q_ARG(double, msg.memory_available),[m[K
+[3.437s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.437s]    35 | [01;36m[K                                  Q_ARG(double, msg.memory_percent),[m[K
+[3.437s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.437s]    36 | [01;36m[K                                  Q_ARG(double, msg.cpu_percent),[m[K
+[3.437s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.438s]    37 | [01;36m[K                                  Q_ARG(double, msg.net_recv),[m[K
+[3.438s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.438s]    38 | [01;36m[K                                  Q_ARG(double, msg.net_send))[m[K;
+[3.438s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.438s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:488:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Func> static typename std::enable_if<((QtPrivate::FunctionPointer<Func>::IsPointerToMemberFunction && (! std::is_convertible<_U1, const char*>::value)) && (QtPrivate::FunctionPointer<Func>::ArgumentCount == 0)), bool>::type QMetaObject::[01;32m[KinvokeMethod[m[K(typename QtPrivate::FunctionPointer<Func>::Object*, Func, typename QtPrivate::FunctionPointer<Func>::ReturnType*)[m[K’
+[3.438s]   488 |     [01;36m[KinvokeMethod[m[K(typename QtPrivate::FunctionPointer<Func>::Object *object,
+[3.438s]       |     [01;36m[K^~~~~~~~~~~~[m[K
+[3.438s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:488:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.438s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:31:34:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 10 provided
+[3.439s]    31 |         [01;36m[KQMetaObject::invokeMethod(this, "updateUI", Qt::QueuedConnection,[m[K
+[3.439s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.439s]    32 | [01;36m[K                                  Q_ARG(QString, QString::fromStdString(msg.host_name)),[m[K
+[3.439s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.439s]    33 | [01;36m[K                                  Q_ARG(double, msg.memory_total),[m[K
+[3.439s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.439s]    34 | [01;36m[K                                  Q_ARG(double, msg.memory_available),[m[K
+[3.439s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.439s]    35 | [01;36m[K                                  Q_ARG(double, msg.memory_percent),[m[K
+[3.439s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.439s]    36 | [01;36m[K                                  Q_ARG(double, msg.cpu_percent),[m[K
+[3.440s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.440s]    37 | [01;36m[K                                  Q_ARG(double, msg.net_recv),[m[K
+[3.440s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.440s]    38 | [01;36m[K                                  Q_ARG(double, msg.net_send))[m[K;
+[3.440s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.440s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:500:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Func> static typename std::enable_if<(((! QtPrivate::FunctionPointer<Func>::IsPointerToMemberFunction) && (! std::is_convertible<_U1, const char*>::value)) && (QtPrivate::FunctionPointer<Func>::ArgumentCount == 0)), bool>::type QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, Func, Qt::ConnectionType, typename QtPrivate::FunctionPointer<Func>::ReturnType*)[m[K’
+[3.440s]   500 |     [01;36m[KinvokeMethod[m[K(QObject *context, Func function,
+[3.440s]       |     [01;36m[K^~~~~~~~~~~~[m[K
+[3.440s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:500:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.440s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:31:34:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 10 provided
+[3.440s]    31 |         [01;36m[KQMetaObject::invokeMethod(this, "updateUI", Qt::QueuedConnection,[m[K
+[3.440s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.441s]    32 | [01;36m[K                                  Q_ARG(QString, QString::fromStdString(msg.host_name)),[m[K
+[3.441s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.441s]    33 | [01;36m[K                                  Q_ARG(double, msg.memory_total),[m[K
+[3.441s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.441s]    34 | [01;36m[K                                  Q_ARG(double, msg.memory_available),[m[K
+[3.441s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.441s]    35 | [01;36m[K                                  Q_ARG(double, msg.memory_percent),[m[K
+[3.441s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.441s]    36 | [01;36m[K                                  Q_ARG(double, msg.cpu_percent),[m[K
+[3.441s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.441s]    37 | [01;36m[K                                  Q_ARG(double, msg.net_recv),[m[K
+[3.441s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.441s]    38 | [01;36m[K                                  Q_ARG(double, msg.net_send))[m[K;
+[3.442s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.442s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:511:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Func> static typename std::enable_if<(((! QtPrivate::FunctionPointer<Func>::IsPointerToMemberFunction) && (! std::is_convertible<_U1, const char*>::value)) && (QtPrivate::FunctionPointer<Func>::ArgumentCount == 0)), bool>::type QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, Func, typename QtPrivate::FunctionPointer<Func>::ReturnType*)[m[K’
+[3.442s]   511 |     [01;36m[KinvokeMethod[m[K(QObject *context, Func function,
+[3.442s]       |     [01;36m[K^~~~~~~~~~~~[m[K
+[3.442s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:511:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.442s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:31:34:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 10 provided
+[3.442s]    31 |         [01;36m[KQMetaObject::invokeMethod(this, "updateUI", Qt::QueuedConnection,[m[K
+[3.442s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.442s]    32 | [01;36m[K                                  Q_ARG(QString, QString::fromStdString(msg.host_name)),[m[K
+[3.442s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.442s]    33 | [01;36m[K                                  Q_ARG(double, msg.memory_total),[m[K
+[3.442s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.443s]    34 | [01;36m[K                                  Q_ARG(double, msg.memory_available),[m[K
+[3.443s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.443s]    35 | [01;36m[K                                  Q_ARG(double, msg.memory_percent),[m[K
+[3.443s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.443s]    36 | [01;36m[K                                  Q_ARG(double, msg.cpu_percent),[m[K
+[3.443s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.443s]    37 | [01;36m[K                                  Q_ARG(double, msg.net_recv),[m[K
+[3.443s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.443s]    38 | [01;36m[K                                  Q_ARG(double, msg.net_send))[m[K;
+[3.443s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.443s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:522:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Func> static typename std::enable_if<(((! QtPrivate::FunctionPointer<Func>::IsPointerToMemberFunction) && (QtPrivate::FunctionPointer<Func>::ArgumentCount == -1)) && (! std::is_convertible<_U1, const char*>::value)), bool>::type QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, Func, Qt::ConnectionType, decltype (function())*)[m[K’
+[3.443s]   522 |     [01;36m[KinvokeMethod[m[K(QObject *context, Func function,
+[3.443s]       |     [01;36m[K^~~~~~~~~~~~[m[K
+[3.444s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:522:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.444s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:31:34:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 10 provided
+[3.444s]    31 |         [01;36m[KQMetaObject::invokeMethod(this, "updateUI", Qt::QueuedConnection,[m[K
+[3.444s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.444s]    32 | [01;36m[K                                  Q_ARG(QString, QString::fromStdString(msg.host_name)),[m[K
+[3.444s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.444s]    33 | [01;36m[K                                  Q_ARG(double, msg.memory_total),[m[K
+[3.444s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.444s]    34 | [01;36m[K                                  Q_ARG(double, msg.memory_available),[m[K
+[3.444s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.444s]    35 | [01;36m[K                                  Q_ARG(double, msg.memory_percent),[m[K
+[3.445s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.445s]    36 | [01;36m[K                                  Q_ARG(double, msg.cpu_percent),[m[K
+[3.445s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.445s]    37 | [01;36m[K                                  Q_ARG(double, msg.net_recv),[m[K
+[3.445s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.445s]    38 | [01;36m[K                                  Q_ARG(double, msg.net_send))[m[K;
+[3.445s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.445s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:535:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Func> static typename std::enable_if<(((! QtPrivate::FunctionPointer<Func>::IsPointerToMemberFunction) && (QtPrivate::FunctionPointer<Func>::ArgumentCount == -1)) && (! std::is_convertible<_U1, const char*>::value)), bool>::type QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, Func, decltype (function())*)[m[K’
+[3.445s]   535 |     [01;36m[KinvokeMethod[m[K(QObject *context, Func function, decltype(function()) *ret)
+[3.445s]       |     [01;36m[K^~~~~~~~~~~~[m[K
+[3.445s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:535:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.446s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:31:34:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 10 provided
+[3.446s]    31 |         [01;36m[KQMetaObject::invokeMethod(this, "updateUI", Qt::QueuedConnection,[m[K
+[3.446s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.446s]    32 | [01;36m[K                                  Q_ARG(QString, QString::fromStdString(msg.host_name)),[m[K
+[3.446s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.446s]    33 | [01;36m[K                                  Q_ARG(double, msg.memory_total),[m[K
+[3.446s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.446s]    34 | [01;36m[K                                  Q_ARG(double, msg.memory_available),[m[K
+[3.446s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.446s]    35 | [01;36m[K                                  Q_ARG(double, msg.memory_percent),[m[K
+[3.446s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.446s]    36 | [01;36m[K                                  Q_ARG(double, msg.cpu_percent),[m[K
+[3.447s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.447s]    37 | [01;36m[K                                  Q_ARG(double, msg.net_recv),[m[K
+[3.447s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.447s]    38 | [01;36m[K                                  Q_ARG(double, msg.net_send))[m[K;
+[3.447s]       |                                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.447s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:400:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic bool QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, const char*, Qt::ConnectionType, QGenericReturnArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument)[m[K’
+[3.447s]   400 |     static bool [01;36m[KinvokeMethod[m[K(QObject *obj, const char *member,
+[3.447s]       |                 [01;36m[K^~~~~~~~~~~~[m[K
+[3.447s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:400:39:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[KSystemStatusSubscriber*[m[K’ to ‘[01m[KQObject*[m[K’
+[3.447s]   400 |     static bool invokeMethod([01;36m[KQObject *obj[m[K, const char *member,
+[3.447s]       |                              [01;36m[K~~~~~~~~~^~~[m[K
+[3.447s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:414:24:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic bool QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, const char*, QGenericReturnArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument)[m[K’
+[3.448s]   414 |     static inline bool [01;36m[KinvokeMethod[m[K(QObject *obj, const char *member,
+[3.448s]       |                        [01;36m[K^~~~~~~~~~~~[m[K
+[3.448s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:414:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[KSystemStatusSubscriber*[m[K’ to ‘[01m[KQObject*[m[K’
+[3.448s]   414 |     static inline bool invokeMethod([01;36m[KQObject *obj[m[K, const char *member,
+[3.448s]       |                                     [01;36m[K~~~~~~~~~^~~[m[K
+[3.448s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:431:24:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic bool QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, const char*, Qt::ConnectionType, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument)[m[K’
+[3.448s]   431 |     static inline bool [01;36m[KinvokeMethod[m[K(QObject *obj, const char *member,
+[3.448s]       |                        [01;36m[K^~~~~~~~~~~~[m[K
+[3.448s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:431:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[KSystemStatusSubscriber*[m[K’ to ‘[01m[KQObject*[m[K’
+[3.449s]   431 |     static inline bool invokeMethod([01;36m[KQObject *obj[m[K, const char *member,
+[3.449s]       |                                     [01;36m[K~~~~~~~~~^~~[m[K
+[3.449s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:448:24:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic bool QMetaObject::[01;32m[KinvokeMethod[m[K(QObject*, const char*, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument, QGenericArgument)[m[K’
+[3.449s]   448 |     static inline bool [01;36m[KinvokeMethod[m[K(QObject *obj, const char *member,
+[3.449s]       |                        [01;36m[K^~~~~~~~~~~~[m[K
+[3.449s] [01m[K/usr/include/x86_64-linux-gnu/qt5/QtCore/qobjectdefs.h:448:46:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[KSystemStatusSubscriber*[m[K’ to ‘[01m[KQObject*[m[K’
+[3.449s]   448 |     static inline bool invokeMethod([01;36m[KQObject *obj[m[K, const char *member,
+[3.449s]       |                                     [01;36m[K~~~~~~~~~^~~[m[K
+[6.148s] gmake[2]: *** [CMakeFiles/SystemStatusSubscriber.dir/build.make:76：CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o] 错误 1
+[6.148s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusSubscriber.dir/all] 错误 2
+[6.149s] gmake: *** [Makefile:146：all] 错误 2
+[6.153s] Invoked command in '/home/xiaver/System-Detection/build/system_status_subscriber' returned '2': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_subscriber -- -j8 -l8

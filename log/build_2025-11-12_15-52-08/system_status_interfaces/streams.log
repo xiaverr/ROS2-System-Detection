@@ -1,0 +1,28 @@
+[0.008s] Invoking command in '/home/xiaver/System-Detection/build/system_status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/xiaver/System-Detection/src/system_status_interfaces -DCMAKE_INSTALL_PREFIX=/home/xiaver/System-Detection/install/system_status_interfaces
+[0.020s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.165s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[0.184s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.190s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.199s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.208s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.217s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.223s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.229s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.246s] Traceback (most recent call last):
+[0.246s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[0.247s]     from catkin_pkg.package import parse_package_string
+[0.247s] ModuleNotFoundError: No module named 'catkin_pkg'
+[0.249s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[0.249s]   execute_process(/home/xiaver/miniconda3/bin/python3
+[0.249s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[0.249s]   /home/xiaver/System-Detection/src/system_status_interfaces/package.xml
+[0.249s]   /home/xiaver/System-Detection/build/system_status_interfaces/ament_cmake_core/package.cmake)
+[0.249s]   returned error code 1
+[0.249s] Call Stack (most recent call first):
+[0.249s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[0.249s]   /opt/ros/jazzy/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[0.249s]   CMakeLists.txt:24 (ament_lint_auto_find_test_dependencies)
+[0.249s] 
+[0.249s] [0m
+[0.249s] -- Configuring incomplete, errors occurred!
+[0.255s] Invoked command in '/home/xiaver/System-Detection/build/system_status_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/xiaver/System-Detection/src/system_status_interfaces -DCMAKE_INSTALL_PREFIX=/home/xiaver/System-Detection/install/system_status_interfaces

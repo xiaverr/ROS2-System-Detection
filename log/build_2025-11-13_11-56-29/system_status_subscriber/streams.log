@@ -1,0 +1,21 @@
+[0.009s] Invoking command in '/home/xiaver/System-Detection/build/system_status_subscriber': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_subscriber -- -j8 -l8
+[0.029s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.208s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.229s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.236s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.245s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.255s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.301s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.302s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.355s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.403s] -- Found system_status_interfaces: 0.0.0 (/home/xiaver/System-Detection/install/system_status_interfaces/share/system_status_interfaces/cmake)
+[0.421s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:77 (message):
+[0.421s]   ament_target_dependencies() the passed package name 'Qt5:Widgets' was not
+[0.421s]   found before
+[0.421s] Call Stack (most recent call first):
+[0.421s]   CMakeLists.txt:15 (ament_target_dependencies)
+[0.421s] 
+[0.421s] [0m
+[0.421s] -- Configuring incomplete, errors occurred!
+[0.427s] gmake: *** [Makefile:267：cmake_check_build_system] 错误 1
+[0.429s] Invoked command in '/home/xiaver/System-Detection/build/system_status_subscriber' returned '2': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/xiaver/System-Detection/build/system_status_subscriber -- -j8 -l8

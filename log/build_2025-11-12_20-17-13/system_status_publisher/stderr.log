@@ -1,0 +1,18 @@
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In function ‘[01m[Kfloat[01;32m[K get_net_send[m[K()[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:93:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+   93 |     [01;31m[Kstd[m[K::string line;
+      |     [01;31m[K^~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:94:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope; did you mean ‘[01m[Klink[m[K’?
+   94 |     getline(proc_stat, [01;31m[Kline[m[K);
+      |                        [01;31m[K^~~~[m[K
+      |                        [32m[Klink[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:99:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+   99 |     [01;31m[Kstd[m[K::string key;
+      |     [01;31m[K^~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:100:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kkey[m[K’ was not declared in this scope; did you mean ‘[01m[Kkey_t[m[K’?
+  100 |     ss >> [01;31m[Kkey[m[K;
+      |           [01;31m[K^~~[m[K
+      |           [32m[Kkey_t[m[K
+gmake[2]: *** [CMakeFiles/SystemStatusPublisher.dir/build.make:76：CMakeFiles/SystemStatusPublisher.dir/src/system_info.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusPublisher.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

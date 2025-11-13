@@ -1,0 +1,13 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/SystemStatusPublisher.dir/src/SystemStatusPublisher.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/SystemStatusPublisher.dir/src/system_info.cpp.o[0m
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:[m[K In member function ‘[01m[Kstd::string SystemInfo::[01;32m[Kget_hostname[m[K()[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/system_info.cpp:8:20:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+    8 |     return hostName
+      |                    [01;31m[K^[m[K
+      |                    [32m[K;[m[K
+    9 | [32m[K}[m[K
+      | [32m[K~[m[K                   
+gmake[2]: *** [CMakeFiles/SystemStatusPublisher.dir/build.make:76：CMakeFiles/SystemStatusPublisher.dir/src/system_info.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusPublisher.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

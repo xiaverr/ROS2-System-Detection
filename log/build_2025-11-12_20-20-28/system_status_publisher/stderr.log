@@ -1,0 +1,10 @@
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/SystemStatusPublisher.cpp:11:17:[m[K [01;31m[Kerror: [m[K‘[01m[KSharedptr[m[K’ in ‘[01m[Kclass SystemInfo[m[K’ does not name a type
+   11 |     SystemInfo::[01;31m[KSharedptr[m[K systemInfo;
+      |                 [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/SystemStatusPublisher.cpp:[m[K In constructor ‘[01m[KSystemStatusPublisher::[01;32m[KSystemStatusPublisher[m[K(std::string)[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_publisher/src/SystemStatusPublisher.cpp:20:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SystemStatusPublisher[m[K’ has no member named ‘[01m[KsystemInfo[m[K’
+   20 |         this->[01;31m[KsystemInfo[m[K = std::make_shared<SystemInfo>();
+      |               [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/SystemStatusPublisher.dir/build.make:90：CMakeFiles/SystemStatusPublisher.dir/src/SystemStatusPublisher.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusPublisher.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

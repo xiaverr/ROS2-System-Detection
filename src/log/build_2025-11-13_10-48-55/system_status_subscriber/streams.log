@@ -1,0 +1,38 @@
+[0.013s] Invoking command in '/home/xiaver/System-Detection/src/build/system_status_subscriber': CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/src/install/system_status_interfaces:/home/xiaver/System-Detection/src/install/system_status_subscriber:/home/xiaver/System-Detection/src/install/system_status_publisher:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/xiaver/System-Detection/src/build/system_status_subscriber -- -j8 -l8
+[0.101s] [ 50%] [32mBuilding CXX object CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o[0m
+[0.360s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:12:41:[m[K [01;35m[Kwarning: [m[Kmissing terminating " character
+[0.360s]    12 |         RCLCPP_INFO(this->get_logger(), [01;35m[K"[m[K收到[%s]指令\n
+[0.360s]       |                                         [01;35m[K^[m[K
+[0.360s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:19:55:[m[K [01;35m[Kwarning: [m[Kmissing terminating " character
+[0.360s]    19 |                                         net_send: %s\n[01;35m[K"[m[K, msg.host_name.c_str());
+[0.360s]       |                                                       [01;35m[K^[m[K
+[0.361s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:41:1:[m[K [01;31m[Kerror: [m[Kunterminated argument list invoking macro "RCLCPP_INFO"
+[0.361s]    41 | 
+[0.361s]       | [01;31m[K^[m[K
+[2.335s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:12:20:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[2.335s]    12 |         RCLCPP_INFO[01;31m[K([m[Kthis->get_logger(), "收到[%s]指令\n
+[2.335s]       |                    [01;31m[K^[m[K
+[2.335s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:5:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[2.336s]     5 | [01;36m[K{[m[K
+[2.336s]       | [01;36m[K^[m[K
+[2.343s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K In member function ‘[01m[Kvoid SystemStatusSubscriber::[01;32m[Ksubscriber_callback[m[K(system_status_interfaces::msg::SystemStatus)[m[K’:
+[2.343s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:12:9:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_INFO[m[K’ was not declared in this scope
+[2.343s]    12 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "收到[%s]指令\n
+[2.343s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[2.344s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:12:20:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[2.344s]    12 |         RCLCPP_INFO[01;31m[K([m[Kthis->get_logger(), "收到[%s]指令\n
+[2.344s]       |                    [01;31m[K^[m[K
+[2.344s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:11:5:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[2.344s]    11 |     [01;36m[K{[m[K
+[2.344s]       |     [01;36m[K^[m[K
+[2.344s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:10:80:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.344s]    10 |     void subscriber_callback([01;35m[Kconst system_status_interfaces::msg::SystemStatus msg[m[K)
+[2.344s]       |                              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[2.344s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K At global scope:
+[2.344s] [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:12:20:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+[2.344s]    12 |         RCLCPP_INFO[01;31m[K([m[Kthis->get_logger(), "收到[%s]指令\n
+[2.344s]       |                    [01;31m[K^[m[K
+[2.990s] gmake[2]: *** [CMakeFiles/SystemStatusSubscriber.dir/build.make:76：CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o] 错误 1
+[2.992s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusSubscriber.dir/all] 错误 2
+[2.992s] gmake: *** [Makefile:146：all] 错误 2
+[2.995s] Invoked command in '/home/xiaver/System-Detection/src/build/system_status_subscriber' returned '2': CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/src/install/system_status_interfaces:/home/xiaver/System-Detection/src/install/system_status_subscriber:/home/xiaver/System-Detection/src/install/system_status_publisher:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/xiaver/System-Detection/src/build/system_status_subscriber -- -j8 -l8

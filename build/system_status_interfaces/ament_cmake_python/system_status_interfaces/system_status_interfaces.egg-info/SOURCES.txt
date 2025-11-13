@@ -1,0 +1,8 @@
+setup.py
+system_status_interfaces/__init__.py
+system_status_interfaces.egg-info/PKG-INFO
+system_status_interfaces.egg-info/SOURCES.txt
+system_status_interfaces.egg-info/dependency_links.txt
+system_status_interfaces.egg-info/top_level.txt
+system_status_interfaces/msg/__init__.py
+system_status_interfaces/msg/_system_status.py

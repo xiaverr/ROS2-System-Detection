@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "system_status_interfaces__py",
+		"source" : "/home/xiaver/System-Detection/src/build/system_status_interfaces/system_status_interfaces__py"
+	}
+}

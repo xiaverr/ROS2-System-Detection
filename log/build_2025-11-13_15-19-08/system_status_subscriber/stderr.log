@@ -1,0 +1,94 @@
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K In member function ‘[01m[Kvoid SystemStatusSubscriber::[01;32m[Ksubscriber_callback[m[K(system_status_interfaces::msg::SystemStatus)[m[K’:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:35:138:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd::__cxx11::basic_string<char>::basic_string(const char [362], const char*, const system_status_interfaces::msg::SystemStatus_<std::allocator<void> >::_cpu_percent_type&, const system_status_interfaces::msg::SystemStatus_<std::allocator<void> >::_memory_percent_type&, const system_status_interfaces::msg::SystemStatus_<std::allocator<void> >::_memory_total_type&, const system_status_interfaces::msg::SystemStatus_<std::allocator<void> >::_memory_available_type&, const system_status_interfaces::msg::SystemStatus_<std::allocator<void> >::_net_send_type&, const system_status_interfaces::msg::SystemStatus_<std::allocator<void> >::_net_recv_type&)[m[K’
+   35 |             msg.host_name.c_str(),msg.cpu_percent, msg.memory_percent, msg.memory_total, msg.memory_available, msg.net_send, msg.net_recv[01;31m[K)[m[K;
+      |                                                                                                                                          [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/13/string:54[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:18[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:1[m[K:
+[01m[K/usr/include/c++/13/bits/basic_string.h:795:9:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class> std::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const _Tp&, const _Alloc&) [35m[K[with <template-parameter-2-2> = _Tp; _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  795 |         [01;36m[Kbasic_string[m[K(const _Tp& __t, const _Alloc& __a = _Alloc())
+      |         [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:795:9:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:35:138:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 8 provided
+   35 |             msg.host_name.c_str(),msg.cpu_percent, msg.memory_percent, msg.memory_total, msg.memory_available, msg.net_send, msg.net_recv[01;36m[K)[m[K;
+      |                                                                                                                                          [01;36m[K^[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:783:9:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class> std::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const _Tp&, size_type, size_type, const _Alloc&) [35m[K[with <template-parameter-2-2> = _Tp; _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  783 |         [01;36m[Kbasic_string[m[K(const _Tp& __t, size_type __pos, size_type __n,
+      |         [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:783:9:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:35:138:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 8 provided
+   35 |             msg.host_name.c_str(),msg.cpu_percent, msg.memory_percent, msg.memory_total, msg.memory_available, msg.net_send, msg.net_recv[01;36m[K)[m[K;
+      |                                                                                                                                          [01;36m[K^[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:760:9:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _InputIterator, class> std::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(_InputIterator, _InputIterator, const _Alloc&) [35m[K[with <template-parameter-2-2> = _InputIterator; _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  760 |         [01;36m[Kbasic_string[m[K(_InputIterator __beg, _InputIterator __end,
+      |         [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:760:9:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:35:138:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 8 provided
+   35 |             msg.host_name.c_str(),msg.cpu_percent, msg.memory_percent, msg.memory_total, msg.memory_available, msg.net_send, msg.net_recv[01;36m[K)[m[K;
+      |                                                                                                                                          [01;36m[K^[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:664:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class> std::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(size_type, _CharT, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  664 |       [01;36m[Kbasic_string[m[K(size_type __n, _CharT __c, const _Alloc& __a = _Alloc())
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:664:7:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:35:138:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 8 provided
+   35 |             msg.host_name.c_str(),msg.cpu_percent, msg.memory_percent, msg.memory_total, msg.memory_available, msg.net_send, msg.net_recv[01;36m[K)[m[K;
+      |                                                                                                                                          [01;36m[K^[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:641:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class> std::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const _CharT*, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  641 |       [01;36m[Kbasic_string[m[K(const _CharT* __s, const _Alloc& __a = _Alloc())
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:641:7:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:35:138:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 8 provided
+   35 |             msg.host_name.c_str(),msg.cpu_percent, msg.memory_percent, msg.memory_total, msg.memory_available, msg.net_send, msg.net_recv[01;36m[K)[m[K;
+      |                                                                                                                                          [01;36m[K^[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:716:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&&, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  716 |       [01;36m[Kbasic_string[m[K(basic_string&& __str, const _Alloc& __a)
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:716:7:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:711:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  711 |       [01;36m[Kbasic_string[m[K(const basic_string& __str, const _Alloc& __a)
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:711:7:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:706:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(std::initializer_list<_Tp>, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  706 |       [01;36m[Kbasic_string[m[K(initializer_list<_CharT> __l, const _Alloc& __a = _Alloc())
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:706:7:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:677:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  677 |       [01;36m[Kbasic_string[m[K(basic_string&& __str) noexcept
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:677:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:619:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const _CharT*, size_type, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>; size_type = long unsigned int][m[K[m[K’
+  619 |       [01;36m[Kbasic_string[m[K(const _CharT* __s, size_type __n,
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:619:7:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:599:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&, size_type, size_type, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>; size_type = long unsigned int][m[K[m[K’
+  599 |       [01;36m[Kbasic_string[m[K(const basic_string& __str, size_type __pos,
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:599:7:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:581:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&, size_type, size_type) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>; size_type = long unsigned int][m[K[m[K’
+  581 |       [01;36m[Kbasic_string[m[K(const basic_string& __str, size_type __pos,
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:581:7:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:564:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&, size_type, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>; size_type = long unsigned int][m[K[m[K’
+  564 |       [01;36m[Kbasic_string[m[K(const basic_string& __str, size_type __pos,
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:564:7:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:547:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  547 |       [01;36m[Kbasic_string[m[K(const basic_string& __str)
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:547:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:535:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  535 |       [01;36m[Kbasic_string[m[K(const _Alloc& __a) _GLIBCXX_NOEXCEPT
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:535:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:522:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K() [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  522 |       [01;36m[Kbasic_string[m[K()
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:522:7:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 8 provided
+[01m[K/usr/include/c++/13/bits/basic_string.h:176:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::[01;32m[Kbasic_string[m[K(__sv_wrapper, const _Alloc&) [35m[K[with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>][m[K[m[K’
+  176 |       [01;36m[Kbasic_string[m[K(__sv_wrapper __svw, const _Alloc& __a)
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/basic_string.h:176:7:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 8 provided
+gmake[2]: *** [CMakeFiles/SystemStatusSubscriber.dir/build.make:76：CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusSubscriber.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

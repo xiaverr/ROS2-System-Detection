@@ -1,0 +1,21 @@
+[0.007s] Invoking command in '/home/xiaver/System-Detection/build/system_status_publisher': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/xiaver/System-Detection/src/system_status_publisher -DCMAKE_INSTALL_PREFIX=/home/xiaver/System-Detection/install/system_status_publisher
+[0.022s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.220s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[0.220s]   By not providing "Findrclcp.cmake" in CMAKE_MODULE_PATH this project has
+[0.220s]   asked CMake to find a package configuration file provided by "rclcp", but
+[0.220s]   CMake did not find one.
+[0.220s] 
+[0.220s]   Could not find a package configuration file provided by "rclcp" with any of
+[0.220s]   the following names:
+[0.220s] 
+[0.220s]     rclcpConfig.cmake
+[0.220s]     rclcp-config.cmake
+[0.220s] 
+[0.221s]   Add the installation prefix of "rclcp" to CMAKE_PREFIX_PATH or set
+[0.221s]   "rclcp_DIR" to a directory containing one of the above files.  If "rclcp"
+[0.221s]   provides a separate development package or SDK, be sure it has been
+[0.221s]   installed.
+[0.221s] 
+[0.221s] [0m
+[0.221s] -- Configuring incomplete, errors occurred!
+[0.223s] Invoked command in '/home/xiaver/System-Detection/build/system_status_publisher' returned '1': AMENT_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/xiaver/System-Detection/install/system_status_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/xiaver/System-Detection/install/system_status_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/xiaver/System-Detection/src/system_status_publisher -DCMAKE_INSTALL_PREFIX=/home/xiaver/System-Detection/install/system_status_publisher

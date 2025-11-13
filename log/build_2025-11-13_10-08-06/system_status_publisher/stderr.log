@@ -1,0 +1,7 @@
+/usr/bin/ld: CMakeFiles/SystemStatusPublisher.dir/src/SystemStatusPublisher.cpp.o: in function `SystemStatusPublisher::publish_callback()':
+SystemStatusPublisher.cpp:(.text._ZN21SystemStatusPublisher16publish_callbackEv[_ZN21SystemStatusPublisher16publish_callbackEv]+0x12a): undefined reference to `SystemInfo::get_net_recv()'
+/usr/bin/ld: SystemStatusPublisher.cpp:(.text._ZN21SystemStatusPublisher16publish_callbackEv[_ZN21SystemStatusPublisher16publish_callbackEv]+0x150): undefined reference to `SystemInfo::get_net_send()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/SystemStatusPublisher.dir/build.make:187：SystemStatusPublisher] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusPublisher.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2
