@@ -1,7 +1,0 @@
-[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:[m[K In member function ‘[01m[Kvoid SystemStatusSubscriber::[01;32m[Ksubscriber_callback[m[K(system_status_interfaces::msg::SystemStatus)[m[K’:
-[01m[K/home/xiaver/System-Detection/src/system_status_subscriber/src/SystemStatusSubscriber.cpp:34:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Klabel[m[K’
-   34 |         [01;31m[Klabel[m[K->setText(QString::fromStdString(content.str()));
-      |         [01;31m[K^~~~~[m[K
-gmake[2]: *** [CMakeFiles/SystemStatusSubscriber.dir/build.make:76：CMakeFiles/SystemStatusSubscriber.dir/src/SystemStatusSubscriber.cpp.o] 错误 1
-gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/SystemStatusSubscriber.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2
